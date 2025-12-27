@@ -1,0 +1,5 @@
+FROM postgres:16.9-alpine
+
+ENV POSTGRES_PASSWORD=root
+ENV POSTGRES_DB=chat-app
+ENV POSTGRES_USER=root
