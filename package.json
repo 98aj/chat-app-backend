@@ -1,9 +1,13 @@
 {
   "name": "chat-app-backend",
   "version": "1.0.0",
-  "main": "index.js",
+  "main": "src/index.js",
+  "type": "module",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node src/index.js",
+    "dev" : "nodemon src/index.js",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "db:psql" : "docker exec -it chat-app-database psql -U root -d chat-app"
   },
   "author": "",
   "license": "ISC",
@@ -15,5 +19,8 @@
     "express": "^5.2.1",
     "jsonwebtoken": "^9.0.3",
     "pg": "^8.16.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
   }
 }
